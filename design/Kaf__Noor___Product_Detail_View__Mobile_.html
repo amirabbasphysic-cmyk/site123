@@ -1,0 +1,400 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kafé Noor — Velvet Cortado</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8e04d1637374b1e2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#FAF7F0',
+        'cream': '#F5EFE6',
+        'dark-wood': '#5C4033',
+        'muted-gold': '#C8A165',
+        'charcoal': '#2B2B2B',
+        'olive': '#2F4F3A',
+        'light-primary': '#5C4033',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#C8A165',
+        'light-on-secondary': '#281800',
+        'light-tertiary': '#2F4F3A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-surface': '#FAF7F0',
+        'light-on-surface': '#2B2B2B',
+        'light-surface-container-low': '#FEFCF9',
+        'light-surface-container': '#F5EFE6',
+        'light-surface-container-high': '#EDE6DA',
+        'light-on-surface-variant': '#504440',
+        'light-outline': '#82746F',
+        'light-outline-variant': '#E5E2DB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Alata"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Alata"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '250ms',
+        'image-scale': '320ms',
+        'drawer-enter': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-scale': '0ms',
+        'drawer-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'image-scale': 'cubic-bezier(0.2, 0, 0, 1)',
+        'drawer-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    html[dir="rtl"] body,
+    html[dir="rtl"] .font-display,
+    html[dir="rtl"] .font-headline,
+    html[dir="rtl"] .font-title,
+    html[dir="rtl"] .font-body,
+    html[dir="rtl"] .font-label {
+      font-family: "Vazirmatn", "Alata", sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary/30">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Contextual Detail Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant/60">
+      <div class="px-page-margin h-14 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <a href="../cafe-menu-mobile/CafeMenuMobile.html" aria-label="Back to menu" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-primary transition-transform duration-state-change active:scale-95">
+            <span class="material-symbols-outlined text-[20px] rtl:rotate-180" aria-hidden="true">arrow_back</span>
+          </a>
+          <div class="flex flex-col leading-none">
+            <span id="brand-name" data-design-text-token="title-md" class="font-display text-title-md text-light-primary">Kafé Noor</span>
+            <span id="table-text" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Table 04</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <div class="inline-flex items-center rounded-full bg-light-surface-container p-0.5" role="group" aria-label="Language">
+            <button id="lang-en" type="button" class="px-2.5 py-1 rounded-full text-label-sm font-label transition-all duration-state-change bg-light-primary text-light-on-primary">EN</button>
+            <button id="lang-fa" type="button" class="px-2.5 py-1 rounded-full text-label-sm font-label transition-all duration-state-change text-light-on-surface-variant">فا</button>
+          </div>
+          <button id="cart-trigger-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open order" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+            <span id="cart-count-pill" class="absolute -top-1 -end-1 min-w-5 h-5 px-1 rounded-full bg-light-primary text-light-on-primary text-label-sm font-label flex items-center justify-center tabular-nums">2</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Product Detail Content -->
+    <main class="flex-1 px-page-margin pt-4 pb-28 flex flex-col gap-6">
+
+      <!-- Studio Product Stage -->
+      <section aria-label="Product photography" class="relative rounded-xl bg-light-surface-container overflow-hidden aspect-[4/3] shadow-[0_8px_30px_rgba(92,64,51,0.06)]">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAHYwRGOgdNdbKJBa1jGaEVbqmhv_CHJCxwBjbasJYB-r6QiweptyTz70HHP_XhBDLuRkrveObmc4WpxoXB8EUD3hy4VdPfKCbFDAGNn-y3VyaGrgECrWs5cirAqkjmZIOuMQGrjAw2r18urLxNIT3kjMmTRas--5XAFa0NEHJSElJq6seaEcMiq0sbqudN1fRfgard4Mn6KAJIxv3J2HwkL8NeV_V7FgSmJmHB1AZy4kxXMWhi" alt="Velvet Cortado in a fluted glass on a warm oak coaster" class="w-full h-full object-cover" data-stitch-original-src="a2ec629c4acb64c5===../../images/prod_cortado.jpg">
+        <span id="origin-badge" data-design-text-token="label-sm" class="absolute bottom-3 start-3 rounded-full bg-light-surface-container-low px-3 py-1 font-label text-label-sm text-light-primary shadow-sm">
+          18g Double Ristretto
+        </span>
+      </section>
+
+      <!-- Title, Price & Tasting Notes -->
+      <section aria-label="Product details" class="flex flex-col gap-3">
+        <div class="flex items-start justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <span id="cat-eyebrow" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Espresso</span>
+            <h1 id="prod-title" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-primary text-balance">Velvet Cortado</h1>
+          </div>
+          <span id="prod-base-price" data-design-text-token="headline-md" class="font-title text-headline-md text-light-primary tabular-nums pt-1">$4.50</span>
+        </div>
+
+        <p id="prod-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          Equal parts double ristretto and textured warm milk. Notes of toasted hazelnut, dark cocoa, and soft caramel.
+        </p>
+
+        <!-- Subtle Tasting Specs -->
+        <div class="grid grid-cols-3 gap-3 pt-1">
+          <div class="rounded-md bg-light-surface-container p-3 flex flex-col gap-0.5">
+            <span id="spec-roast-label" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Roast</span>
+            <span id="spec-roast-val" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Medium</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container p-3 flex flex-col gap-0.5">
+            <span id="spec-origin-label" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Origin</span>
+            <span id="spec-origin-val" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Ethiopia</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container p-3 flex flex-col gap-0.5">
+            <span id="spec-prep-label" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Prep</span>
+            <span id="spec-prep-val" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface tabular-nums">4 min</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Preferences -->
+      <section aria-label="Customization" class="flex flex-col gap-5 pt-2 border-t border-light-outline-variant/60">
+        <!-- Size -->
+        <div class="flex flex-col gap-2.5">
+          <span id="size-label" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Size</span>
+          <div id="size-group" class="grid grid-cols-2 gap-2.5"></div>
+        </div>
+
+        <!-- Milk -->
+        <div class="flex flex-col gap-2.5">
+          <span id="milk-label" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Milk</span>
+          <div id="milk-group" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <!-- Temperature -->
+        <div class="flex flex-col gap-2.5">
+          <span id="temp-label" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Temperature</span>
+          <div id="temp-group" class="grid grid-cols-2 gap-2.5"></div>
+        </div>
+
+        <!-- Optional Note -->
+        <div class="flex flex-col gap-2">
+          <label for="barista-note" id="note-label" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Note for Barista</label>
+          <input id="barista-note" type="text" placeholder="Less foam, extra cinnamon..." class="w-full rounded-md bg-light-surface-container border border-light-outline-variant px-4 py-3 text-body-md font-body text-light-on-surface placeholder:text-light-on-surface-variant/70 focus:border-light-primary focus:ring-0">
+        </div>
+      </section>
+
+      <!-- Added Feedback Toast -->
+      <div id="added-toast" hidden class="rounded-full bg-light-tertiary text-light-on-tertiary px-4 py-2.5 flex items-center justify-center gap-2">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+        <span id="added-toast-text" data-design-text-token="label-lg" class="font-label text-label-lg">Added to your table order</span>
+      </div>
+
+    </main>
+
+    <!-- Sticky Bottom Action Bar -->
+    <footer class="fixed bottom-0 inset-x-0 z-30 bg-light-surface border-t border-light-outline-variant/60 px-page-margin py-3.5">
+      <div class="flex items-center justify-between gap-3">
+        <div class="inline-flex items-center gap-2 rounded-full bg-light-surface-container px-2 py-1.5">
+          <button id="qty-minus" type="button" aria-label="Decrease quantity" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-primary flex items-center justify-center active:scale-95">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">remove</span>
+          </button>
+          <span id="qty-val" class="font-label text-label-lg text-light-on-surface tabular-nums min-w-5 text-center">1</span>
+          <button id="qty-plus" type="button" aria-label="Increase quantity" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-primary flex items-center justify-center active:scale-95">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+          </button>
+        </div>
+
+        <button id="add-order-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="flex-1 inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-5 py-3 transition-transform duration-state-change active:scale-[0.98]">
+          <span id="add-order-label" data-design-text-token="label-lg" class="font-label text-label-lg">Add to Order</span>
+          <span id="add-order-total" data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums">$5.10</span>
+        </button>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    const DATA = {
+      en: {
+        brand: "Kafé Noor",
+        table: "Table 04",
+        originBadge: "18g Double Ristretto",
+        category: "Espresso",
+        title: "Velvet Cortado",
+        desc: "Equal parts double ristretto and textured warm milk. Notes of toasted hazelnut, dark cocoa, and soft caramel.",
+        roastLabel: "Roast",
+        roastVal: "Medium",
+        originLabel: "Origin",
+        originVal: "Ethiopia",
+        prepLabel: "Prep",
+        prepVal: "4 min",
+        sizeLabel: "Size",
+        milkLabel: "Milk",
+        tempLabel: "Temperature",
+        noteLabel: "Note for Barista",
+        notePlaceholder: "Less foam, extra cinnamon...",
+        addToOrder: "Add to Order",
+        addedToast: "Added to your table order",
+        sizes: [
+          { label: "Single (120ml)", delta: 0 },
+          { label: "Double (180ml)", delta: 1.0 }
+        ],
+        milks: [
+          { label: "Whole Milk", delta: 0 },
+          { label: "Oat Milk (+$0.60)", delta: 0.6 },
+          { label: "Almond Milk (+$0.60)", delta: 0.6 }
+        ],
+        temps: ["Warm (60°C)", "Extra Hot (70°C)"]
+      },
+      fa: {
+        brand: "کافه نور",
+        table: "میز ۰۴",
+        originBadge: "۱۸ گرم دبل ریسترتو",
+        category: "اسپرسو",
+        title: "کورتادو مخملی",
+        desc: "ترکیب متعادل دبل ریسترتو و شیر گرم لطیف با نت‌های فندق برشته، کاکائو تلخ و کارامل.",
+        roastLabel: "رست",
+        roastVal: "مدیوم",
+        originLabel: "خاستگاه",
+        originVal: "اتیوپی",
+        prepLabel: "آماده‌سازی",
+        prepVal: "۴ دقیقه",
+        sizeLabel: "اندازه",
+        milkLabel: "نوع شیر",
+        tempLabel: "دما",
+        noteLabel: "توضیح برای باریستا",
+        notePlaceholder: "فوم کمتر، دارچین اضافه...",
+        addToOrder: "افزودن به سفارش",
+        addedToast: "به سفارش میز شما اضافه شد",
+        sizes: [
+          { label: "تک (۱۲۰ میلی‌لیتر)", delta: 0 },
+          { label: "دبل (۱۸۰ میلی‌لیتر)", delta: 1.0 }
+        ],
+        milks: [
+          { label: "شیر کامل", delta: 0 },
+          { label: "شیر جو دوسر (+$0.60)", delta: 0.6 },
+          { label: "شیر بادام (+$0.60)", delta: 0.6 }
+        ],
+        temps: ["ملایم (۶۰°)", "داغ‌تر (۷۰°)"]
+      }
+    };
+
+    const BASE_PRICE = 4.50;
+    let state = {
+      lang: "en",
+      sizeIdx: 0,
+      milkIdx: 1,
+      tempIdx: 0,
+      qty: 1,
+      cartCount: 2
+    };
+
+    const $ = (id) => document.getElementById(id);
+    const formatPrice = (n) => `$${n.toFixed(2)}`;
+
+    function render() {
+      const t = DATA[state.lang];
+      const isFa = state.lang === "fa";
+      document.documentElement.lang = isFa ? "fa" : "en";
+      document.documentElement.dir = isFa ? "rtl" : "ltr";
+
+      $("brand-name").textContent = t.brand;
+      $("table-text").textContent = t.table;
+      $("origin-badge").textContent = t.originBadge;
+      $("cat-eyebrow").textContent = t.category;
+      $("prod-title").textContent = t.title;
+      $("prod-base-price").textContent = formatPrice(BASE_PRICE);
+      $("prod-desc").textContent = t.desc;
+      $("spec-roast-label").textContent = t.roastLabel;
+      $("spec-roast-val").textContent = t.roastVal;
+      $("spec-origin-label").textContent = t.originLabel;
+      $("spec-origin-val").textContent = t.originVal;
+      $("spec-prep-label").textContent = t.prepLabel;
+      $("spec-prep-val").textContent = t.prepVal;
+      $("size-label").textContent = t.sizeLabel;
+      $("milk-label").textContent = t.milkLabel;
+      $("temp-label").textContent = t.tempLabel;
+      $("note-label").textContent = t.noteLabel;
+      $("barista-note").placeholder = t.notePlaceholder;
+      $("add-order-label").textContent = t.addToOrder;
+      $("added-toast-text").textContent = t.addedToast;
+      $("cart-count-pill").textContent = state.cartCount;
+      $("qty-val").textContent = state.qty;
+
+      if (isFa) {
+        $("lang-fa").className = "px-2.5 py-1 rounded-full text-label-sm font-label transition-all duration-state-change bg-light-primary text-light-on-primary";
+        $("lang-en").className = "px-2.5 py-1 rounded-full text-label-sm font-label transition-all duration-state-change text-light-on-surface-variant";
+      } else {
+        $("lang-en").className = "px-2.5 py-1 rounded-full text-label-sm font-label transition-all duration-state-change bg-light-primary text-light-on-primary";
+        $("lang-fa").className = "px-2.5 py-1 rounded-full text-label-sm font-label transition-all duration-state-change text-light-on-surface-variant";
+      }
+
+      $("size-group").innerHTML = t.sizes.map((s, idx) => `
+        <button type="button" data-size-idx="${idx}" class="px-4 py-2.5 rounded-full text-body-sm font-body transition-colors duration-state-change ${idx === state.sizeIdx ? "bg-light-primary text-light-on-primary" : "bg-light-surface-container text-light-on-surface"}">
+          ${s.label}
+        </button>
+      `).join("");
+
+      $("milk-group").innerHTML = t.milks.map((m, idx) => `
+        <button type="button" data-milk-idx="${idx}" class="px-4 py-2 rounded-full text-body-sm font-body transition-colors duration-state-change ${idx === state.milkIdx ? "bg-light-primary text-light-on-primary" : "bg-light-surface-container text-light-on-surface"}">
+          ${m.label}
+        </button>
+      `).join("");
+
+      $("temp-group").innerHTML = t.temps.map((temp, idx) => `
+        <button type="button" data-temp-idx="${idx}" class="px-4 py-2.5 rounded-full text-body-sm font-body transition-colors duration-state-change ${idx === state.tempIdx ? "bg-light-primary text-light-on-primary" : "bg-light-surface-container text-light-on-surface"}">
+          ${temp}
+        </button>
+      `).join("");
+
+      const unitPrice = BASE_PRICE + t.sizes[state.sizeIdx].delta + t.milks[state.milkIdx].delta;
+      $("add-order-total").textContent = formatPrice(unitPrice * state.qty);
+
+      $("size-group").querySelectorAll("[data-size-idx]").forEach((btn) => {
+        btn.addEventListener("click", () => { state.sizeIdx = Number(btn.getAttribute("data-size-idx")); render(); });
+      });
+      $("milk-group").querySelectorAll("[data-milk-idx]").forEach((btn) => {
+        btn.addEventListener("click", () => { state.milkIdx = Number(btn.getAttribute("data-milk-idx")); render(); });
+      });
+      $("temp-group").querySelectorAll("[data-temp-idx]").forEach((btn) => {
+        btn.addEventListener("click", () => { state.tempIdx = Number(btn.getAttribute("data-temp-idx")); render(); });
+      });
+    }
+
+    $("lang-en").addEventListener("click", () => { state.lang = "en"; render(); });
+    $("lang-fa").addEventListener("click", () => { state.lang = "fa"; render(); });
+    $("qty-minus").addEventListener("click", () => { if (state.qty > 1) { state.qty -= 1; render(); } });
+    $("qty-plus").addEventListener("click", () => { state.qty += 1; render(); });
+    $("add-order-btn").addEventListener("click", () => {
+      state.cartCount += state.qty;
+      render();
+      $("added-toast").hidden = false;
+      setTimeout(() => { $("added-toast").hidden = true; }, 2400);
+    });
+
+    render();
+  </script>
+
+
+</body></html>
